@@ -1,0 +1,15 @@
+videos url
+
+video 1:
+
+<iframe width="407" height="229" src="https://www.youtube.com/embed/nNvd8CnVpAs" title="90-second Video Mashup from RS Connect — RS" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
+Video 2:
+
+<iframe width="407" height="229" src="https://www.youtube.com/embed/azGkEsOwV6g" title="Tech Talk: Unlock automation potential with Omron advanced vision systems | RS" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+Video 3:
+
+<iframe width="407" height="229" src="https://www.youtube.com/embed/NVC_K7Nu30Y" title="Our Engineers Your Projects — RS" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+

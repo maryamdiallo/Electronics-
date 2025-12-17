@@ -1,0 +1,300 @@
+/* BASIC RESET */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #ffffff;
+    color: #111;
+}
+
+/* MAIN WRAPPER */
+.page-wrapper {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 24px 16px 80px;
+}
+
+/* TITLE */
+.site-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.site-title {
+    font-size: 54px;
+    font-weight: 800;
+    color: #ff3b30;
+    letter-spacing: 4px;
+    text-shadow: 2px 3px 0 #000;
+}
+
+/* SUBHEADING */
+.subheading-section {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.subheading {
+    font-size: 50px;
+    font-weight: 600;
+}
+
+/* DIVIDER LINE */
+.divider {
+    border-bottom: 3px solid #111;
+    margin: 20px 0 30px;
+}
+
+/* PRODUCT SECTION */
+.product-section {
+    margin-bottom: 40px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.product-card {
+    border: 1px solid #e0e0e0;
+    padding: 16px 12px 18px;
+    text-align: left;
+    background: #fff;
+}
+
+.product-image {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    margin-bottom: 12px;
+}
+
+.product-name {
+    font-size: 12px;
+    line-height: 1.4;
+    margin-bottom: 10px;
+}
+
+.product-price {
+    font-weight: 700;
+    margin-bottom: 4px;
+    font-size: 13px;
+}
+
+.product-meta {
+    font-size: 10px;
+    color: #777;
+    margin-bottom: 10px;
+}
+
+/* BUTTONS */
+.btn-primary,
+.btn-secondary {
+    border: none;
+    padding: 6px 20px;
+    font-size: 12px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.btn-primary {
+    background: #0046be;
+    color: #fff;
+}
+
+.btn-secondary {
+    background: #0046be;
+    color: #fff;
+    border-radius: 3px;
+}
+
+/* BANNER */
+
+.banner-section {
+    margin: 0;
+    padding: 0;
+}
+
+
+.banner-box {
+    display: flex;
+    border: 1px solid #ddd;
+    background: #fff;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    padding-bottom: 0;
+}
+
+/* LEFT IMAGE */
+.banner-left img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    object-position: center;
+}
+
+
+.banner-left img {
+    width: 90%;
+    height: 220px;
+    object-fit: cover;
+}
+
+/* RIGHT TEXT AREA */
+.banner-right {
+    flex: 1;
+    padding: 18px 18px 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+
+/* Fluke logo */
+.fluke-logo {
+    width: 80px;
+    margin-bottom: 10px;
+}
+
+/* Description text */
+.banner-text {
+    font-size: 12px;
+    line-height: 1.7;
+    margin-bottom: 10px;
+    color: #060606;
+    max-width: 430px;
+
+}
+
+/* Link */
+.banner-link {
+    font-size: 13px;
+    color: #0054d1;
+    text-decoration: underline;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+
+
+/* VIDEOS SECTION */
+.videos-header {
+    margin-bottom: 20px;
+    align-items: center;
+}
+
+.videos-header h2 {
+    font-size: 26px;
+    font-weight: 700;
+    align-items: center;
+}
+
+.videos-section {
+    margin-bottom: 40px;
+}
+
+.videos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-bottom: 20px;
+}
+
+.video-card {
+    text-align: left;
+}
+
+.video-wrapper {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%;
+    margin-bottom: 8px;
+}
+
+.video-wrapper iframe {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    left: 0;
+    top: 0;
+}
+
+.video-caption {
+    font-size: 16px;
+    color: #070707;
+    text-align: center;
+    margin-top: 6pxß;
+}
+
+.video-cta {
+    display: flex;
+    justify-content: flex-end;
+    padding-right: 30px;
+}
+
+
+/* FOOTER */
+/* FOOTER */
+.site-footer {
+    background: #430412;
+    /* dark wine/red */
+    color: #ffffff;
+    padding: 18px 0 22px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+}
+
+.footer-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+}
+
+.footer-column {
+    text-align: left;
+}
+
+.footer-column h4 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 6px;
+    color: #ffffff;
+}
+
+.footer-column p {
+    margin: 10px 0;
+    font-size: 12px;
+    line-height: 1.6;
+    color: #e3e3e3;
+}
+
+body {
+    margin: 0;
+}
+
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .videos-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-inner {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
